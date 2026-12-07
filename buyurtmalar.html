@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"   content="width=device-width, initial-scale=1.0">
+<title>Navbatga yozilish - Mehrjon Kids </title>  
+<link rel="stylesheet" href="style.css">
+</head>    
+<body>
+
+
+<header>
+<h1>Navbatga yozilish</h1> 
+<p>Mehrjon Kids - Bolalar salomatligi</p>   
+</header>
+
+<nav>
+<a href="main.html">Bosh sahifa</a>    
+<a href="catalog.html">Shifokorlar</a>
+<a href="buyurtmalar">Navbatga yozilish</a>
+</nav>
+
+<main>
+<h2>Navbatga yoziling</h2>    
+<p>Formani to'ldiring, biz sizga aloqaga chiqamiz! </p>
+
+<form id="orderForm" style="text-align: left;">
+<label>Onangiz / otangiz ismi:</label><br>
+<input type="text" id="name" placeholder="Masalan: Dilnoza" required style="width: 100%; padding: 12px; margin: 8px 0 15px 0; border-radius: 10px; border: 1px; solid: #ddd;"><br>
+
+<label>Telefon raqamingiz:</label>
+<input type="tel" id="phone" placeholder="+998 90 123 45 67" required style="width: 100%; padding: 12px; margin: 8px  0 15px 0; border-radius: 10px; border: 1px solid #ddd;"></b>
+
+<label>Qaysi shifokor kerak</label><br>
+<select id="doctor" style="width: 100%; padding: 12px; margin: 8px 0 15px 0; border-radius: 10px; border: 1px solid #ddd;">
+<option>Pediatr - Bolalar shifokori</option>    
+<option>Nevropatolog</option>
+<option>Stomatolog</option>
+</select><br>
+
+<label>Bola yoshi:</label>
+<input type="text" id="age" placeholder="Masalan" 5 yosh style="width: 100%; padding: 12px; margin: 8px 0 15px 0; border-radius: 10px; border: 1px; solid: #ddd;"><br>
+ 
+<button type="submit" class="btn" style="border: none; width: 100%; cursor: pointer;">Yuborish</button>
+</form>
+
+
+<p id="result" style="margin-top: 15px; color: green; font-weight: bold;"></p>
+
+<a class="btn telegram" href="https://t.me/Mehrjon_Kids">Telegram orqali yozish</a> 
+</main>
+
+<footer>
+<p>2026 Mehrjon Kids</p>    
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

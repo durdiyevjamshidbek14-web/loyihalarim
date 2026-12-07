@@ -1,0 +1,20 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+body { background: #FFF5F8; color: #333; }
+
+
+header { background: #B565D8; color: white; text-align: center;  padding:  30px 10px; }
+header h1 { font-size: 32px; }
+header P { margin-top: }
+
+nav { background: white; display: flex;  justify-content:  center; gap: 15px; padding: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+nav a { text-decoration: none; color: #B565D8; font-weight: bold; }
+
+main { max-wigth: 700px; margin: 20px  auto;   background:   white;  padding: 20px; border-radius: 15px; border-radius: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); text-align: center; }
+main h2 { color: #B565D8; margin-bottom: 10px; }
+main p { line-height: 1.6; margin-bottom: 15px; }
+
+.btn { display: block; background: #FF6FAE; color: white; text-decoration: none; padding: 13px; border-radius: 10px; font-weight: bold; margin-top: 10px; }
+.btn .telegram { background: #229ED9; }
+
+footer { text-align: center; padding: 20px; color: #888; }
